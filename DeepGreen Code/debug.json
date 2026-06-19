@@ -1,0 +1,39 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "```json\n{\n  \"disease\": \"Black spot\",\n  \"confidence\": \"High\",\n  \"symptoms\": \"Dark brown to black spots on leaves, often with a fringed edge. Spots can coalesce, causing leaves to yellow and drop prematurely.\",\n  \"treatment\": \"Remove and destroy infected leaves. Apply a fungicide containing mancozeb, chlorothalonil, or copper.  Good air circulation is crucial. Consider disease-resistant rose varieties.\",\n  \"prevention\": \"Plant disease-resistant rose varieties. Ensure good air circulation around plants by spacing them appropriately and pruning to open the canopy. Avoid overhead watering, which can spread the disease. Clean up fallen leaves in autumn to remove overwintering fungal spores.\"\n}\n```\n"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "avgLogprobs": -0.15592665550036308
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 330,
+    "candidatesTokenCount": 156,
+    "totalTokenCount": 486,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 72
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 258
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 156
+      }
+    ]
+  },
+  "modelVersion": "gemini-1.5-flash",
+  "responseId": "DajPaMzyAd2KqtsPkovY6Ag"
+}
